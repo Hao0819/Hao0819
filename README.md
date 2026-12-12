@@ -1,10 +1,3 @@
-<img
-  height="190"
-  align="right"
-  src="./assets/kamen-rider-ryuki.jpg"
-  alt="Kamen Rider Ryuki"
-/>
-
 <a href="https://git.io/typing-svg">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=999&color=0E69BB&vCenter=false&repeat=false&width=360&lines=Hi%2C+I%27m+Jun+Hao."
@@ -52,9 +45,6 @@ Outside of work and university projects, I enjoy building my own applications wi
 Flutter. My recent project is an offline music player for Android, where I'm
 exploring mobile architecture, local data storage, and application development.
 
-Away from the screen, I'm into **Kamen Rider** and **anime** — a few favourites
-are at the bottom of this page.
-
 ## My Tech Stack
 
 ### Languages
@@ -90,30 +80,5 @@ are at the bottom of this page.
 <img alt="Commit calendar" src="./metrics.plugin.isocalendar.svg" />
 
 <img alt="Languages activity" src="./metrics.plugin.languages.svg" />
-
-## Off-hours
-
-Some of my favourites.
-
-<!-- Ryuki 在最上面的右上角，这里就不重复放了。
-     三张一排共约 745px，在 README 正文宽度内，不会折行。 -->
-<table>
-  <tr>
-    <td align="center">
-      <img height="200" src="./assets/kamen-rider-blade.jpg" alt="Kamen Rider Blade" />
-    </td>
-    <td align="center">
-      <img height="200" src="./assets/goku.jpg" alt="Goku" />
-    </td>
-    <td align="center">
-      <img height="200" src="./assets/hibari-kyoya.jpg" alt="Hibari Kyoya" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Kamen Rider Blade</b></sub></td>
-    <td align="center"><sub><b>Goku</b> · Dragon Ball</sub></td>
-    <td align="center"><sub><b>Hibari Kyoya</b> · Hitman Reborn</sub></td>
-  </tr>
-</table>
 
 ⭐ If you find something useful in my repositories, a star is always appreciated!
