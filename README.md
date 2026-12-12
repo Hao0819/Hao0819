@@ -14,7 +14,6 @@
 - journey: TARUMT → Deng Kai R&D → backend engineering
 - enjoy building my own apps and shipping them
 
-btw beyond code, I'm into Kamen Rider and anime.
 
 <picture>
   <source
