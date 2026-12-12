@@ -1,64 +1,50 @@
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=999&color=0E69BB&vCenter=false&repeat=false&width=360&lines=Hi%2C+I%27m+Jun+Hao."
-    alt="Hi, I'm Jun Hao."
-  />
-</a>
+<h1 align="center">Hi, I'm Jun Hao 👋</h1>
 
-![Software Engineering Undergrad](https://img.shields.io/badge/Software_Engineering_Undergrad-21262D?style=flat-square)
-![Mobile Developer](https://img.shields.io/badge/Mobile_Developer-21262D?style=flat-square)
+<p align="center">
+  Software Engineering undergraduate at TARUMT, Malaysia<br>
+  Backend-focused, with hands-on mobile and IoT experience
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hao0819.github.io-0E69BB?style=flat-square&logo=googlechrome&logoColor=white)](https://hao0819.github.io) ![Profile views](https://komarev.com/ghpvc/?username=Hao0819&style=flat-square&color=0E69BB&label=Profile+views)
+<p align="center">
+  <a href="https://hao0819.github.io"><img src="https://img.shields.io/badge/Portfolio-hao0819.github.io-0E69BB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/junhao0819"><img src="https://img.shields.io/badge/LinkedIn-junhao0819-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=Hao0819&label=Profile+views&color=0E69BB&style=for-the-badge" alt="Profile views">
+</p>
 
-- I build mobile apps that talk to hardware — BLE, Wi-Fi, MQTT
-- journey: TARUMT → Deng Kai R&D → backend engineering
-- enjoy building my own apps and shipping them
+---
 
+## 🧑‍💻 About Me
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Hao0819/Hao0819/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Hao0819/Hao0819/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Hao0819/Hao0819/output/github-snake.svg"
-  />
-</picture>
+- 🎓 Bachelor of Software Engineering at **TARUMT** (2026 – 2028, expected); Diploma in Computer Science completed
+- 🏢 Industrial training in **R&D at Deng Kai Sdn Bhd**: built React Native apps that communicate with hardware over **BLE, Wi-Fi and MQTT**
+- 🔨 Currently building an **offline music player for Android** with Flutter, focusing on app architecture and local storage
+- 🎯 Aiming to become a **backend software engineer**
+- 🤝 Open to internships, junior developer roles and collaboration
 
-## About Me
+## 🛠️ Tech Stack
 
-I'm a software engineering student at **TARUMT** with a growing focus on backend
-software engineering and mobile application development.
+**Languages**
 
-During my industrial training at **Deng Kai Sdn Bhd**, I worked in the R&D
-department, developing React Native applications that communicate with hardware
-through BLE, Wi-Fi, and MQTT. This experience gave me hands-on exposure to
-connecting mobile applications with real-world devices and IoT systems.
+[![Languages](https://skills.syvixor.com/api/icons?i=java,kotlin,python,cpp,js,ts,dart)](https://github.com/syvixor/skills-icons)
 
-Outside of work and university projects, I enjoy building my own applications with
-Flutter. My recent project is an offline music player for Android, where I'm
-exploring mobile architecture, local data storage, and application development.
-
-## My Tech Stack
-
-### Languages
-
-[![Languages](https://skills.syvixor.com/api/icons?i=java,dart,kotlin,ts,js,cpp,python)](https://github.com/syvixor/skills-icons)
-
-### Mobile
+**Mobile**
 
 [![Mobile](https://skills.syvixor.com/api/icons?i=flutter,reactnative,androidstudio)](https://github.com/syvixor/skills-icons)
 
-### Backend & Tools
+**Backend & Tools**
 
 [![Backend and Tools](https://skills.syvixor.com/api/icons?i=firebase,oracle,git,github,figma)](https://github.com/syvixor/skills-icons)
 
-## GitHub Stats
+## 📌 Featured Projects
+
+| Project | Description | Tech |
+| --- | --- | --- |
+| [**FUNNY_Music**](https://github.com/Hao0819/FUNNY_Music) | Offline music player for Android | Flutter, Dart |
+| [**Student Academic Performance Prediction**](https://github.com/Hao0819/Machine-Learning-Supervised---Student-Academic-Performance-Prediction) | Supervised machine learning model that predicts student academic performance | Python, Jupyter Notebook |
+| [**TARUMTResorts**](https://github.com/Hao0819/TARUMTResorts) | Resort management system (team assignment) built around custom data structures | Java |
+| [**Portfolio Website**](https://github.com/Hao0819/Hao0819.github.io) | My personal portfolio site | HTML, CSS, JavaScript |
+
+## 📊 GitHub Stats
 
 <picture>
   <source
@@ -76,8 +62,13 @@ exploring mobile architecture, local data storage, and application development.
 </picture>
 
 <!-- Rendered daily by .github/workflows/metrics.yml (lowlighter/metrics) -->
-<img alt="Commit calendar" src="./metrics.plugin.isocalendar.svg" />
-
 <img alt="Languages activity" src="./metrics.plugin.languages.svg" />
 
-⭐ If you find something useful in my repositories, a star is always appreciated!
+## 📫 Get in Touch
+
+- Portfolio: [hao0819.github.io](https://hao0819.github.io)
+- LinkedIn: [linkedin.com/in/junhao0819](https://www.linkedin.com/in/junhao0819)
+
+---
+
+<p align="center">⭐ If you find something useful in my repositories, a star is always appreciated!</p>
